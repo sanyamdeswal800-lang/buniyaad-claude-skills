@@ -37,6 +37,6 @@ Local changes to third-party skills: `watch/scripts/download.py` calls `python -
 Smart App Control blocks the `yt-dlp.exe` shim).
 
 ## Licences
+All of Sanyam's own skills are **MIT licensed** (© 2026 Sanyam Deswal) — see `LICENSE` at the repo
+root and in each skill folder. You're free to use, change and share them.
 Each third-party skill keeps its original licence (MIT or CC-BY-4.0) — see `CREDITS.md`.
-`shorts-script`, `longform-script` and `research-dossier` are MIT (© 2026 Sanyam Deswal).
-The other skills by Sanyam have no open licence yet: you may read them here, but ask before reusing.

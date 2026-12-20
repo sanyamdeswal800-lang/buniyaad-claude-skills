@@ -1,0 +1,34 @@
+﻿{
+  "title": "Survivorship bias (example)",
+  "format": "short",
+  "engine": "edge",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+8%",
+  "caption_style": "pop",
+  "output": "example-short.mp4",
+  "scenes": [
+    {
+      "say": "AI तुम्हारी job ले पाएगा या नहीं, यह एक सवाल बताएगा।",
+      "caption": "AI tumhari job le paayega ya nahi, yeh ek sawaal batayega.",
+      "title": "AI vs TUMHARA DIMAAG",
+      "visual": {"type": "gradient", "colors": ["#1a1a2e", "#e94560"]}
+    },
+    {
+      "say": "Second World War है, और तुम Air Force के commander हो। Wings पे गोलियाँ, engine पे कोई निशान नहीं। Armour कहाँ लगाओगे?",
+      "caption": "Second World War hai, aur tum Air Force ke commander ho. Wings pe goliyan, engine pe koi nishan nahi. Armour kahan lagaoge?",
+      "title": "Wings ya engine?",
+      "visual": {"type": "gradient", "colors": ["#0f2027", "#2c5364"]}
+    },
+    {"say": "", "duration": 2, "title": "2...1...", "visual": {"type": "color", "color": "#111111"}},
+    {
+      "say": "Wings बोला ना? Congratulations, तुमने अभी पूरी air force उड़ा दी।",
+      "caption": "Wings bola na? Congratulations, tumne abhi poori air force uda di.",
+      "visual": {"type": "gradient", "colors": ["#3a1c71", "#d76d77"]}
+    },
+    {
+      "say": "जो दोस्त हर topper का interview देख के अपना time table बदल लेता है, उसे यह भेज दो। और यह सवाल याद रखना, क्योंकि...",
+      "caption": "Jo dost har topper ka interview dekh ke apna time table badal leta hai, usse yeh bhej do. Aur yeh sawaal yaad rakhna, kyunki...",
+      "visual": {"type": "gradient", "colors": ["#141e30", "#243b55"]}
+    }
+  ]
+}
